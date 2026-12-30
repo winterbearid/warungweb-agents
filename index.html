@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WarungWeb Agents — Open Agentic Web demo</title>
+<meta name="description" content="A discoverable agent network for Indonesian micro-shops. Fictional demo data.">
+<link rel="alternate" type="application/json" href="./agent-manifest.json" title="Agent manifest">
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#f6f7f4;color:#14201d}main{max-width:860px;margin:auto;padding:20px}
+h1{color:#0f766e;margin-bottom:4px}.badge{display:inline-block;background:#0f766e;color:#fff;border-radius:999px;padding:2px 10px;font-size:12px}
+.card{background:#fff;border:1px solid #d9e2de;border-radius:14px;padding:16px;margin:14px 0}
+#log{white-space:pre-wrap;min-height:180px}.msg{margin:10px 0;padding:10px 12px;border-radius:12px;white-space:pre-wrap}
+.me{background:#e0f2f1;text-align:right}.agent{background:#eef3f1}.trace{font-size:12px;color:#52635e}
+input,button,textarea{font:inherit}input[type=text]{width:100%;padding:12px;border:1px solid #b9c8c2;border-radius:10px;box-sizing:border-box}
+button{background:#0f766e;color:#fff;border:0;border-radius:10px;padding:11px 16px;cursor:pointer;margin-top:8px}
+.chip{background:#fff;color:#0f766e;border:1px solid #0f766e;margin:4px 4px 0 0;padding:7px 10px}
+small{color:#52635e}code{background:#eef3f1;padding:1px 5px;border-radius:5px}
+</style></head><body><main>
+<span class="badge">OPEN AGENTIC WEB · MVP PROFILE 0.3</span>
+<h1>WarungWeb Agents</h1>
+<p>A discoverable agent network for Indonesian micro-shops (<em>warung</em>). Ask about stock, prices, and opening hours, or draft a pickup order for human confirmation. <strong>All shop data here is fictional demo data.</strong> Nothing is ever sent or paid from this page.</p>
+<div class="card"><strong>Agent network</strong> <span id="net-status">loading…</span><br>
+<small>Manifest: <a href="./agent-manifest.json">agent-manifest.json</a> · Network: <a href="./warungweb.network.json">warungweb.network.json</a> · Actions: <a href="./actions.json">actions.json</a> · Links: <a href="./links.json">links.json</a></small></div>
+<div class="card"><div id="log" aria-live="polite"></div>
+<div id="chips"></div>
+<input id="q" type="text" placeholder="Which nearby warung has cooking oil under Rp20,000 and can prepare it for pickup?" aria-label="Ask the agent network">
+<button id="send">Ask agents</button></div>
+<details class="card"><summary><strong>AI model settings (optional, bring your own key)</strong></summary>
+<p><small>This demo runtime is deterministic and needs no key and makes no model call. If you save a router/key here it stays in your browser's local storage only and is never sent to this site or any peer.</small></p>
+<label>Router base URL <input id="router" type="text" placeholder="https://api.otari.ai/api/v1"></label>
+<label>Model <input id="model" type="text" placeholder="alibaba/qwen3.8-flash"></label>
+<label>API key <input id="key" type="password" autocomplete="off" placeholder="stored only in your browser"></label>
+<button id="save-key">Save locally</button> <button id="clear-key">Delete saved settings</button> <span id="key-status"></span></details>
+<p><small>Built for the Cognizant Open Agentic Web Challenge. Peer policy: closed — no other site is contacted without your explicit consent. Watermark: @winterbearid</small></p>
+</main><script type="module" src="./app.js"></script></body></html>
