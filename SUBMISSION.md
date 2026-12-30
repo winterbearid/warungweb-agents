@@ -46,3 +46,9 @@ federation so neighbourhoods of shops can answer together.
 - [ ] Video <2 min on YouTube/Vimeo public: site running + entrant explaining in own voice (NOT AI-generated) — see VIDEO_SCRIPT.md
 - [ ] Paste description above, site URL, repo URL, video URL, screenshot
 - [ ] Submit before deadline; do not submit before the human-voice video exists
+
+## Links (verified 31 Dec 2026)
+- Repository: https://github.com/winterbearid/warungweb-agents (public, main f4fb4387c865779fdf31609c23b8a1e3646996ef, repo page HTTP 200)
+- Live demo (GitHub Pages, enable Settings > Pages > main/root, then verify 200): https://winterbearid.github.io/warungweb-agents/
+- Agent manifest: https://winterbearid.github.io/warungweb-agents/agent-manifest.json
+- Agent network: https://winterbearid.github.io/warungweb-agents/warungweb.network.json
